@@ -1,5 +1,8 @@
 # 卜算（busuan）— vanna 收编版
 
+![upstream](https://github.com/vanna-ai/vanna) · license `MIT` · community preservation fork
+
+
 > 原项目：[vanna-ai/vanna](https://github.com/vanna-ai/vanna)（23,783★）· 🤖 Chat with your SQL database 📊. Accurate Text-to-SQL Generation via LLMs using Agentic Retrieval 🔄.。
 
 本仓为上游归档后的收编存档与社区延续版：代码底层不做重写、接口冻结，原版 README 完整存档于 [docs/README-upstream.md](docs/README-upstream.md)。
